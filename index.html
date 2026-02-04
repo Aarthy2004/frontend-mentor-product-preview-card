@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+
+  <title>Frontend Mentor | Product preview card component</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@700&family=Montserrat:wght@500&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: hsl(30, 38%, 92%);
+      font-family: 'Montserrat', sans-serif;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    /* Container */
+    .container {
+      display: flex;
+      max-width: 500px;
+      border-radius: 10px;
+      overflow: hidden;
+      background-color: white;
+    }
+
+    /* Image Section */
+    .image img {
+      width: 250px;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* Card Content */
+    .card {
+      padding: 20px;
+      width: 250px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .upper {
+      text-transform: uppercase;
+      letter-spacing: 5px;
+      font-size: 12px;
+      color: hsl(228, 12%, 48%);
+    }
+
+    .card h1 {
+      font-family: 'Fraunces', serif;
+      font-size: 1.6rem;
+      line-height: 1.2;
+      margin: 10px 0;
+    }
+
+    .para {
+      font-size: 14px;
+      line-height: 1.5;
+      color: hsl(228, 12%, 48%);
+    }
+
+    /* Price */
+    .price-container {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      margin: 15px 0;
+    }
+
+    .price {
+      font-family: 'Fraunces', serif;
+      font-size: 2rem;
+      color: hsl(158, 36%, 37%);
+    }
+
+    .old-price {
+      text-decoration: line-through;
+      color: hsl(228, 12%, 48%);
+      font-size: 14px;
+    }
+
+    /* Button */
+    .cart-button {
+      background-color:  hsl(158, 36%, 37%);
+      border: none;
+      border-radius: 8px;
+      color: white;
+      height: 45px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .cart-button:hover {
+      background-color: hsl(158, 36%, 25%);
+    }
+
+    /* Mobile Responsive */
+    @media (max-width: 600px) {
+      .container {
+        flex-direction: column;
+        width: 90%;
+        margin: 70px 15px;
+      }
+
+     .image img {
+        width: 100%;
+        height: auto;
+        display: block;
+      }
+
+
+      .card {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <main class="container">
+   <div class="image">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./images/image-product-mobile.jpg">
+    <img src="./images/image-product-desktop.jpg" alt="Gabrielle Essence Eau De Parfum bottle">
+  </picture>
+</div>
+
+    <section class="card">
+      <p class="upper">Perfume</p>
+
+      <h1>Gabrielle Essence Eau De Parfum</h1>
+
+      <p class="para">
+        A floral, solar and voluptuous interpretation composed by Olivier Polge,
+        Perfumer-Creator for the House of CHANEL.
+      </p>
+
+      <div class="price-container">
+        <p class="price">$149.99</p>
+        <span class="old-price">$169.99</span>
+      </div>
+
+      <button class="cart-button">
+        <img src="./images/icon-cart.svg" alt="" width="15" height="15">
+        Add to Cart
+      </button>
+    </section>
+  </main>
+
+</body>
+</html>
